@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <title>Practice 7 - SignUP-Form</title>
+    </head>
+    <body>
+        <article class="page" id="signupForm">
+        <div class="image">
+            <img src="assets/image.jpg" alt="Newsletter">
+        </div>
+        <div class="text-container">
+            <h4 class="title">Subscribe to our Newsletter</h4>
+            <h4 class="description">Join thousands getting emails in their inbox.</h4>
+        </div>
+        
+        <form class="form-container" id="emailForm">
+            <div class="form-group">
+                <input
+                    type="email"
+                    id="email"
+                    class="input-email"
+                    placeholder="example@gmail.com"
+                    required
+                >
+            </div>
+        </form>
+
+        <div class="error-message" id="errorMessage">Please enter a valid email address</div>
+        <button class="subscription" id="subscribeBtn">Subscribe</button>
+    </article>
+
+    <article class="final" id="finalScreen">
+        <div class="image">
+            <img src="assets/Icon.png" alt="Success">
+        </div>
+        <div class="text-container2">
+            <h4 class="title-final">
+                Your subscription has been placed<br>
+                for <span class="user-email" id="userEmail"></span>!
+            </h4>
+        </div>
+        <button class="thanks" id="thanksBtn">Thanks!</button>
+    </article>
+    </body>
+</html>
